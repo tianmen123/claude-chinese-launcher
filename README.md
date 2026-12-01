@@ -15,11 +15,11 @@
 
 - macOS 13 或更新版本。
 - 已安装并配置 Claude 简体中文副本，路径为 `~/Applications/Claude-zh-CN.app`。
-- 当前发布包为 Apple Silicon（arm64）构建。
+- 当前发布包为 macOS 通用构建，支持 Apple Silicon（arm64）与 Intel（x86_64）。
 
 ## 安装和使用
 
-1. 从本仓库的 Releases 下载 `Claude-Chinese-Launcher-macOS-arm64.zip`。
+1. 从本仓库的 Releases 下载 `Claude-Chinese-Launcher-macOS-universal.zip`。
 2. 解压并将 `Claude 中文启动器.app` 放入“应用程序”文件夹。
 3. 打开启动器，选择“启动 Claude 聊天模式”或“Code 编程模式”。
 
